@@ -1,0 +1,372 @@
+/* sections/workflow/workflow.css */
+
+.process-terminal {
+    width: 100%;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0;
+    border-radius: 12px;
+    border: 1px solid #2a2a2a;
+    background: #0e0e0e;
+    box-shadow: 0 0 40px rgba(255, 107, 0, 0.06);
+    overflow: hidden;
+    height: auto;
+}
+
+.process-terminal-topbar {
+    position: relative;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #111111;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.process-terminal-controls {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.process-dot {
+    width: 12px;
+    height: 12px;
+    display: block;
+    border-radius: 999px;
+}
+
+.process-dot-red {
+    background: #ff5f57;
+}
+
+.process-dot-yellow {
+    background: #ffbd2e;
+}
+
+.process-dot-green {
+    background: #28c840;
+}
+
+.process-terminal-title {
+    max-width: calc(100% - 120px);
+    color: #666666;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 12px;
+    line-height: 1;
+    letter-spacing: 0.02em;
+    text-align: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.process-terminal-body {
+    padding: 32px;
+    background: #0e0e0e;
+    overflow-y: auto;
+    overflow-x: hidden;
+    font-family: "Courier New", Courier, monospace;
+    scrollbar-width: thin;
+    scrollbar-color: #2a2a2a transparent;
+}
+
+/* Fixed terminal body heights */
+@media (min-width: 1024px) {
+    .process-terminal-body {
+        height: 420px;
+        min-height: 420px;
+        max-height: 420px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .process-terminal-body {
+        height: 360px;
+        min-height: 360px;
+        max-height: 360px;
+    }
+}
+
+@media (max-width: 767px) {
+    .process-terminal-body {
+        height: 260px;
+        min-height: 260px;
+        max-height: 260px;
+    }
+}
+
+/* Scrollbar */
+.process-terminal-body::-webkit-scrollbar {
+    width: 4px;
+}
+
+.process-terminal-body::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.process-terminal-body::-webkit-scrollbar-thumb {
+    background: #2a2a2a;
+    border-radius: 2px;
+}
+
+/* Step visibility */
+.process-step,
+.process-system-ready {
+    opacity: 0;
+    min-height: 0;
+}
+
+.process-step.is-active,
+.process-step.is-complete,
+.process-system-ready.is-active,
+.process-system-ready.is-complete {
+    opacity: 1;
+}
+
+/* Terminal typography */
+.process-command {
+    min-height: 22px;
+    color: #ff6b00;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 15px;
+    line-height: 1.55;
+    font-weight: 600;
+    white-space: pre-wrap;
+    background: transparent;
+}
+
+.process-title-line {
+    min-height: 22px;
+    margin-top: 4px;
+    color: #ffffff;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    background: transparent;
+}
+
+.process-body-lines {
+    margin-top: 4px;
+}
+
+.process-body-line {
+    opacity: 0;
+    transform: translateY(4px);
+    padding-left: 18px;
+    color: #aaaaaa;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 13px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    background: transparent;
+    transition:
+        opacity 0.28s ease,
+        transform 0.28s ease;
+}
+
+.process-body-line.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.process-status {
+    opacity: 0;
+    margin-top: 5px;
+    padding-left: 18px;
+    color: #28c840;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 12px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    background: transparent;
+    transition: opacity 0.25s ease;
+}
+
+.process-status.is-visible {
+    opacity: 1;
+}
+
+.process-separator {
+    display: none;
+    width: 100%;
+    height: 1px;
+    margin: 18px 0;
+    background: #1a1a1a;
+}
+
+.process-separator.is-visible {
+    display: block;
+}
+
+/* Clean single cursor only */
+.cursor {
+    display: inline-block;
+    color: #ff6b00;
+    animation: blink 0.7s step-end infinite;
+    font-weight: 400;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.process-system-ready {
+    margin-top: 18px;
+}
+
+.process-ready-line {
+    color: #28c840;
+}
+
+.process-footer-note {
+    margin-top: 40px;
+    color: rgba(229, 226, 225, 0.48);
+    font-family: "Courier New", Courier, monospace;
+    font-size: 11px;
+    line-height: 1.7;
+    letter-spacing: 0.16em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Prevent any highlight or cursor bleed */
+.process-command,
+.process-title-line,
+.process-body-line,
+.process-status,
+.process-ready-line,
+.process-command *,
+.process-title-line *,
+.process-body-line *,
+.process-status *,
+.process-ready-line * {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+/* Mobile only */
+@media (max-width: 767px) {
+    #workflow {
+        padding: 32px 20px !important;
+    }
+
+    #workflow>.text-center {
+        padding-left: 16px;
+        padding-right: 16px;
+        margin-bottom: 0 !important;
+    }
+
+    #workflow .font-label-mono {
+        font-size: 11px !important;
+        margin-bottom: 8px !important;
+    }
+
+    #workflow h2.font-headline-lg {
+        font-size: 24px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 20px !important;
+    }
+
+    .process-terminal {
+        width: calc(100% - 32px);
+        max-width: calc(100% - 32px);
+        margin: 0 16px;
+        border-radius: 8px;
+        padding: 0;
+    }
+
+    .process-terminal-topbar {
+        height: auto;
+        min-height: unset;
+        padding: 8px 12px;
+    }
+
+    .process-terminal-controls {
+        left: 12px;
+        gap: 6px;
+    }
+
+    .process-dot {
+        width: 8px;
+        height: 8px;
+    }
+
+    .process-terminal-title {
+        max-width: calc(100% - 80px);
+        font-size: 10px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .process-terminal-body {
+        padding: 14px 12px;
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    .process-command {
+        font-size: 11px;
+        margin-bottom: 6px;
+    }
+
+    .process-title-line {
+        font-size: 11px;
+        font-weight: 600;
+        margin-bottom: 6px;
+    }
+
+    .process-body-lines {
+        margin-top: 0;
+    }
+
+    .process-body-line {
+        padding-left: 10px;
+        font-size: 11px;
+        line-height: 1.6;
+        word-break: break-word;
+        overflow-wrap: break-word;
+        white-space: pre-wrap;
+    }
+
+    .process-status {
+        padding-left: 10px;
+        margin-top: 6px;
+        font-size: 10px;
+    }
+
+    .process-step.is-complete {
+        margin-bottom: 24px;
+    }
+
+    .process-separator {
+        margin: 16px 0;
+    }
+
+    .process-system-ready {
+        margin-top: 16px;
+    }
+
+    .process-footer-note {
+        margin-top: 16px;
+        padding: 0 10px;
+        font-size: 10px;
+        letter-spacing: 0.06em;
+    }
+}

@@ -1,0 +1,220 @@
+/* sections/tech/tech.css */
+
+/* ---------------- Pipeline pulsing dots ---------------- */
+@keyframes pulse-fade {
+
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scale(0.9);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+.pulse-dot {
+  animation: pulse-fade 2s infinite ease-in-out !important;
+}
+
+@media (max-width: 767px) {
+  #tech {
+    padding-top: 72px !important;
+    padding-bottom: 52px !important;
+  }
+
+  #tech .text-center.mb-16,
+  #tech .text-center.mb-20 {
+    margin-bottom: 26px !important;
+  }
+
+  #tech .text-center p:first-child {
+    margin-bottom: 10px !important;
+  }
+
+  #tech .text-center h2 {
+    font-size: clamp(32px, 9.6vw, 42px) !important;
+    line-height: 1.04 !important;
+    letter-spacing: -0.045em !important;
+    margin-bottom: 12px !important;
+  }
+
+  #tech .text-center p:last-child {
+    max-width: 320px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+  }
+
+  #pipeline-container {
+    position: relative !important;
+    padding: 0 14px !important;
+    overflow: visible !important;
+  }
+
+  #pipeline-svg,
+  #pipeline-container #pipeline-svg {
+    display: block !important;
+    overflow: visible !important;
+    z-index: 1 !important;
+  }
+
+  #pipeline-container>.grid {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 0 !important;
+  }
+
+  #pipeline-container>.grid>div {
+    width: 100% !important;
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #pipeline-container>.grid>div:not(:last-child) {
+    margin-bottom: 54px !important;
+  }
+
+  #pipeline-container h3 {
+    margin-top: 0 !important;
+    margin-bottom: 10px !important;
+    font-size: 9px !important;
+    line-height: 1 !important;
+    letter-spacing: 0.24em !important;
+  }
+
+  #pipeline-container>.grid>div>div {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin: 0 !important;
+  }
+
+  .pipeline-node {
+    width: min(76vw, 220px) !important;
+    max-width: 220px !important;
+    height: 38px !important;
+    min-height: 38px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding: 8px 18px !important;
+    font-size: 12px !important;
+    border-radius: 999px !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+  }
+
+  .pipeline-node span:last-child {
+    min-width: 0 !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+  }
+
+  /* Kill any old pseudo connector rules from global/mobile CSS */
+  #pipeline-container>.grid>div::before,
+  #pipeline-container>.grid>div::after,
+  #pipeline-container>.grid>div>div::before,
+  #pipeline-container>.grid>div>div::after {
+    display: none !important;
+    content: none !important;
+  }
+
+
+}
+
+/* ---------------- Tech Desktop / Large Screen Responsiveness ---------------- */
+/* Does not affect mobile under 768px */
+@media (min-width: 768px) {
+  #tech {
+    overflow: visible !important;
+  }
+
+  #pipeline-container {
+    max-width: min(100%, 1120px) !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-top: clamp(40px, 4vw, 58px) !important;
+    padding-bottom: clamp(40px, 4vw, 58px) !important;
+    overflow: visible !important;
+  }
+
+  #pipeline-container>.grid {
+    grid-template-columns:
+      minmax(170px, 1fr) minmax(210px, 1.12fr) minmax(170px, 1fr) !important;
+    column-gap: clamp(20px, 4vw, 64px) !important;
+    align-items: center !important;
+  }
+
+  #pipeline-container>.grid>div {
+    min-width: 0 !important;
+  }
+
+  .pipeline-node {
+    min-width: 0 !important;
+  }
+
+  .pipeline-left-node,
+  .pipeline-right-node {
+    width: min(100%, 190px) !important;
+    max-width: 190px !important;
+  }
+
+  .pipeline-center-node {
+    width: min(100%, 214px) !important;
+    max-width: 214px !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  #pipeline-container {
+    max-width: 1180px !important;
+  }
+
+  #pipeline-container>.grid {
+    column-gap: clamp(54px, 5vw, 92px) !important;
+  }
+
+  .pipeline-left-node,
+  .pipeline-right-node {
+    max-width: 200px !important;
+  }
+
+  .pipeline-center-node {
+    max-width: 224px !important;
+  }
+}
+
+@media (min-width: 1536px) {
+  #pipeline-container {
+    max-width: 1240px !important;
+  }
+
+  #pipeline-container>.grid {
+    column-gap: 108px !important;
+  }
+}
+
+/* Hide SVG pipes until final app layout is ready */
+#pipeline-svg {
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+body.page-loaded #pipeline-svg,
+body.app-ready #pipeline-svg {
+  opacity: 1;
+}

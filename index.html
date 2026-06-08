@@ -1,0 +1,175 @@
+<!doctype html>
+<html class="dark" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>AHAD — Frontend Developer & AI Automation Engineer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=Hanken+Grotesk:wght@400;500&amp;family=Geist:wght@400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20260604" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            secondary: "#ffb59a",
+            "surface-variant": "#353534",
+            "primary-fixed-dim": "#ffb68b",
+            "surface-container-low": "#1c1b1b",
+            background: "#131313",
+            "tertiary-fixed": "#cde5ff",
+            "primary-container": "#fd7a03",
+            "on-primary": "#522300",
+            "on-secondary-fixed": "#380d00",
+            outline: "#a78b7c",
+            primary: "#ffb68b",
+            "on-primary-fixed": "#321300",
+            "secondary-fixed": "#ffdbce",
+            "tertiary-container": "#00a7fd",
+            "secondary-fixed-dim": "#ffb59a",
+            "on-error-container": "#ffdad6",
+            "on-tertiary": "#003352",
+            "outline-variant": "#584235",
+            "on-secondary-container": "#ffa684",
+            tertiary: "#94ccff",
+            "primary-fixed": "#ffdbc8",
+            "tertiary-fixed-dim": "#94ccff",
+            "on-surface-variant": "#dfc0af",
+            "surface-container-highest": "#353534",
+            "on-tertiary-fixed-variant": "#004b74",
+            "surface-dim": "#131313",
+            "secondary-container": "#882d00",
+            "on-tertiary-fixed": "#001d32",
+            "on-secondary-fixed-variant": "#802a00",
+            "on-background": "#e5e2e1",
+            "inverse-surface": "#e5e2e1",
+            "on-tertiary-container": "#00395b",
+            "on-primary-fixed-variant": "#743400",
+            "inverse-on-surface": "#313030",
+            "surface-bright": "#393939",
+            "inverse-primary": "#994700",
+            "surface-tint": "#ffb68b",
+            "on-primary-container": "#5b2800",
+            "surface-container": "#201f1f",
+            "error-container": "#93000a",
+            "on-secondary": "#5b1b00",
+            "on-error": "#690005",
+            surface: "#131313",
+            "surface-container-lowest": "#0e0e0e",
+            "on-surface": "#e5e2e1",
+            "surface-container-high": "#2a2a2a",
+            error: "#ffb4ab",
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px",
+          },
+          spacing: {
+            "margin-desktop": "48px",
+            unit: "8px",
+            "margin-mobile": "20px",
+            "section-gap": "120px",
+            gutter: "24px",
+            "container-max": "1120px",
+          },
+          fontFamily: {
+            "headline-lg": ["Sora"],
+            "label-mono": ["Geist"],
+            "display-xl": ["Sora"],
+            "display-xl-mobile": ["Sora"],
+            "body-md": ["Hanken Grotesk"],
+            "body-lg": ["Hanken Grotesk"],
+            "headline-md": ["Sora"],
+          },
+          fontSize: {
+            "headline-lg": [
+              "40px",
+              {
+                lineHeight: "48px",
+                letterSpacing: "-0.02em",
+                fontWeight: "600",
+              },
+            ],
+            "label-mono": [
+              "11px",
+              {
+                lineHeight: "16px",
+                letterSpacing: "0.1em",
+                fontWeight: "500",
+              },
+            ],
+            "display-xl": [
+              "68px",
+              {
+                lineHeight: "76px",
+                letterSpacing: "-0.04em",
+                fontWeight: "700",
+              },
+            ],
+            "display-xl-mobile": [
+              "40px",
+              {
+                lineHeight: "44px",
+                letterSpacing: "-0.02em",
+                fontWeight: "700",
+              },
+            ],
+            "body-md": ["15px", { lineHeight: "22px", fontWeight: "400" }],
+            "body-lg": ["16px", { lineHeight: "26px", fontWeight: "400" }],
+            "headline-md": [
+              "28px",
+              {
+                lineHeight: "36px",
+                letterSpacing: "-0.01em",
+                fontWeight: "600",
+              },
+            ],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+  </style>
+  <link rel="stylesheet" href="mobile-fixes.css?v=20260604" />
+</head>
+
+<body class="antialiased">
+  <!-- Custom Cursor Elements -->
+  <div class="cursor-dot" data-cursor-dot></div>
+  <div class="cursor-outline" data-cursor-outline></div>
+
+  <!-- Navigation -->
+  <div id="header-root" style="position:relative;z-index:9999;"></div>
+  <main class="relative overflow-x-hidden">
+    <!-- Hero Section -->
+    <div id="hero-root"></div>
+    <!-- Credibility / About Section -->
+    <div id="about-root"></div>
+    <!-- Credentials Section -->
+    <div id="credentials-root"></div>
+    <!-- Projects Section -->
+    <div id="work-root"></div>
+    <!-- Skills Section -->
+    <div id="tech-root"></div>
+    <!-- Process Section -->
+    <div id="workflow-root"></div>
+    <!-- Contact Section -->
+    <div id="contact-root"></div>
+  </main>
+  <!-- Footer -->
+  <div id="footer-root"></div>
+  <script src="script.js?v=20260604"></script>
+  <script src="scripts/loader.js"></script>
+</body>
+
+</html>

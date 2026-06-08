@@ -1,0 +1,116 @@
+<section class="py-section-gap px-4 md:px-margin-desktop max-w-container-max mx-auto relative" id="tech">
+  <div
+    class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] orange-glow opacity-20 pointer-events-none -z-10">
+  </div>
+
+  <!-- Header -->
+  <div class="text-center mb-16">
+    <p class="font-label-mono text-label-mono text-primary uppercase mb-3 tracking-widest">
+      Technical Ecosystem
+    </p>
+    <h2 class="font-headline-lg text-headline-lg mb-5">
+      One person. The full stack.
+    </h2>
+    <p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">
+      Frontend to automation backend to AI layer — I own the entire system, not just one piece of it.
+    </p>
+  </div>
+
+  <!-- Pipeline Flow Visualization -->
+  <div class="relative w-full py-12" id="pipeline-container">
+    <!-- SVG Overlay for desktop connecting pipes -->
+    <svg class="absolute inset-0 w-full h-full pointer-events-none" id="pipeline-svg">
+      <g id="pipes-group"></g>
+      <g id="particles-group"></g>
+    </svg>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7 md:gap-0 relative z-10 items-center justify-items-center">
+      <!-- LEFT COLUMN: FRONTEND -->
+      <div class="flex flex-col items-center gap-6 w-full justify-center">
+        <h3 class="font-label-mono text-xs text-primary uppercase tracking-widest mt-4 md:mt-0 mb-2 text-center">
+          FRONTEND
+        </h3>
+
+        <div class="flex flex-col gap-2 md:gap-6 items-center w-full">
+          <div
+            class="pipeline-node pipeline-left-node relative flex items-center gap-3 px-5 py-2.5 rounded-full bg-[#1a1a1a] border border-[#3a4a5a] text-white text-[13px] font-medium w-full max-w-[220px] md:max-w-[190px] shadow-[inset_0_0_10px_rgba(59,130,246,0.25)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#3b82f6] pulse-dot shrink-0 shadow-[0_0_8px_#3b82f6]"></span>
+            <span class="truncate">Interfaces</span>
+          </div>
+
+          <div
+            class="pipeline-node pipeline-left-node relative flex items-center gap-3 px-5 py-2.5 rounded-full bg-[#1a1a1a] border border-[#3a4a5a] text-white text-[13px] font-medium w-full max-w-[220px] md:max-w-[190px] shadow-[inset_0_0_10px_rgba(59,130,246,0.25)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#3b82f6] pulse-dot shrink-0 shadow-[0_0_8px_#3b82f6]"></span>
+            <span class="truncate">Real-time UI</span>
+          </div>
+
+          <div
+            class="pipeline-node pipeline-left-node relative flex items-center gap-3 px-5 py-2.5 rounded-full bg-[#1a1a1a] border border-[#3a4a5a] text-white text-[13px] font-medium w-full max-w-[220px] md:max-w-[190px] shadow-[inset_0_0_10px_rgba(59,130,246,0.25)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#3b82f6] pulse-dot shrink-0 shadow-[0_0_8px_#3b82f6]"></span>
+            <span class="truncate">Components</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CENTER COLUMN: AUTOMATION -->
+      <div class="flex flex-col items-center gap-6 w-full justify-center md:scale-[1.05] relative z-20">
+        <h3 class="font-label-mono text-xs text-primary uppercase tracking-widest mt-4 md:mt-0 mb-2 text-center">
+          AUTOMATION
+        </h3>
+
+        <div class="flex flex-col gap-2 md:gap-6 items-center w-full">
+          <div
+            class="pipeline-node pipeline-center-node relative flex items-center gap-3 px-6 py-3 rounded-full bg-[#1a1a1a] border border-[#FF6B00] text-white text-[13.5px] font-medium w-full max-w-[220px] md:max-w-[210px] shadow-[inset_0_0_15px_rgba(255,107,0,0.5),0_0_10px_rgba(255,107,0,0.15)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#FF6B00] pulse-dot shrink-0 shadow-[0_0_8px_#FF6B00]"></span>
+            <span class="truncate">Workflows</span>
+          </div>
+
+          <div
+            class="pipeline-node pipeline-center-node relative flex items-center gap-3 px-6 py-3 rounded-full bg-[#1a1a1a] border border-[#FF6B00] text-white text-[13.5px] font-medium w-full max-w-[220px] md:max-w-[210px] shadow-[inset_0_0_15px_rgba(255,107,0,0.5),0_0_10px_rgba(255,107,0,0.15)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#FF6B00] pulse-dot shrink-0 shadow-[0_0_8px_#FF6B00]"></span>
+            <span class="truncate">AI Agents</span>
+          </div>
+
+          <div
+            class="pipeline-node pipeline-center-node relative flex items-center gap-3 px-6 py-3 rounded-full bg-[#1a1a1a] border border-[#FF6B00] text-white text-[13.5px] font-medium w-full max-w-[220px] md:max-w-[210px] shadow-[inset_0_0_15px_rgba(255,107,0,0.5),0_0_10px_rgba(255,107,0,0.15)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#FF6B00] pulse-dot shrink-0 shadow-[0_0_8px_#FF6B00]"></span>
+            <span class="truncate">Data Pipelines</span>
+          </div>
+
+          <div
+            class="pipeline-node pipeline-center-node relative flex items-center gap-3 px-6 py-3 rounded-full bg-[#1a1a1a] border border-[#FF6B00] text-white text-[13.5px] font-medium w-full max-w-[220px] md:max-w-[210px] shadow-[inset_0_0_15px_rgba(255,107,0,0.5),0_0_10px_rgba(255,107,0,0.15)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#FF6B00] pulse-dot shrink-0 shadow-[0_0_8px_#FF6B00]"></span>
+            <span class="truncate">Webhooks</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: OUTPUT -->
+      <div class="flex flex-col items-center gap-6 w-full justify-center">
+        <h3 class="font-label-mono text-xs text-primary uppercase tracking-widest mt-4 md:mt-0 mb-2 text-center">
+          OUTPUT
+        </h3>
+
+        <div class="flex flex-col gap-2 md:gap-6 items-center w-full">
+          <div
+            class="pipeline-node pipeline-right-node relative flex items-center gap-3 px-5 py-2.5 rounded-full bg-[#1a1a1a] border border-[#8a6a2a] text-white text-[13px] font-medium w-full max-w-[220px] md:max-w-[190px] shadow-[inset_0_0_10px_rgba(138,106,42,0.4)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#f59e0b] pulse-dot shrink-0 shadow-[0_0_8px_#f59e0b]"></span>
+            <span class="truncate">Live Ops</span>
+          </div>
+
+          <div
+            class="pipeline-node pipeline-right-node relative flex items-center gap-3 px-5 py-2.5 rounded-full bg-[#1a1a1a] border border-[#8a6a2a] text-white text-[13px] font-medium w-full max-w-[220px] md:max-w-[190px] shadow-[inset_0_0_10px_rgba(138,106,42,0.4)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#f59e0b] pulse-dot shrink-0 shadow-[0_0_8px_#f59e0b]"></span>
+            <span class="truncate">Chat Systems</span>
+          </div>
+
+          <div
+            class="pipeline-node pipeline-right-node relative flex items-center gap-3 px-5 py-2.5 rounded-full bg-[#1a1a1a] border border-[#8a6a2a] text-white text-[13px] font-medium w-full max-w-[220px] md:max-w-[190px] shadow-[inset_0_0_10px_rgba(138,106,42,0.4)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#f59e0b] pulse-dot shrink-0 shadow-[0_0_8px_#f59e0b]"></span>
+            <span class="truncate">Doc Processing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

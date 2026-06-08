@@ -1,0 +1,404 @@
+/* sections/hero/hero.css */
+
+.hero-redesign-section {
+    height: 100vh;
+    width: 100%;
+    background: #0a0a0a;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Orange Glow Behind Name */
+.hero-redesign-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 50% 35% at 50% 58%, rgba(255, 107, 0, 0.10) 0%, transparent 70%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Giant Name behind photo */
+.hero-redesign-name {
+    position: absolute;
+    font-size: clamp(80px, 11vw, 160px);
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.9);
+    white-space: nowrap;
+    left: 50%;
+    top: 90px;
+    transform: translateX(-50%);
+    z-index: 0;
+    letter-spacing: -0.01em;
+    font-family: "Sora", sans-serif;
+    text-align: center;
+    pointer-events: none;
+    user-select: none;
+}
+
+/* Centered photo */
+.hero-redesign-photo {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    height: 85%;
+    width: auto;
+    object-fit: contain;
+    object-position: bottom center;
+    z-index: 2;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+/* Left Side Mid-Height */
+.hero-redesign-left-mid {
+    position: absolute;
+    left: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hero-redesign-left-mid .status-item {
+    font-family: "Geist", monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #888;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+}
+
+.hero-redesign-left-mid .status-item .status-dot {
+    color: #FF6B00;
+}
+
+.hero-redesign-left-mid .stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.hero-redesign-left-mid .stat-item .stat-number {
+    font-family: "Sora", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.1;
+}
+
+.hero-redesign-left-mid .stat-item .stat-label {
+    font-family: "Geist", monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #555;
+    letter-spacing: 0.05em;
+}
+
+/* Right Side Mid-Height */
+.hero-redesign-right-mid {
+    position: absolute;
+    right: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: right;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hero-redesign-right-mid .right-mid-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.hero-redesign-right-mid .right-mid-item .item-label {
+    font-family: "Geist", monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #FF6B00;
+    letter-spacing: 0.05em;
+}
+
+.hero-redesign-right-mid .right-mid-item .item-value {
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 13px;
+    color: #888;
+    line-height: 1.3;
+}
+
+/* Bottom-Left Contact */
+.hero-redesign-contact {
+    position: absolute;
+    bottom: 36px;
+    left: 40px;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.hero-redesign-contact .contact-row {
+    font-family: monospace;
+    font-size: 12px;
+    color: #888;
+    line-height: 1.5;
+}
+
+.hero-redesign-contact .contact-row .prefix {
+    color: #FF6B00;
+    margin-right: 12px;
+    display: inline-block;
+    width: 10px;
+}
+
+/* Bottom-Right Socials */
+.hero-redesign-socials {
+    position: absolute;
+    bottom: 36px;
+    right: 40px;
+    text-align: right;
+    z-index: 3;
+    max-width: 320px;
+}
+
+.hero-redesign-socials .description-text {
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.hero-redesign-socials .socials-row {
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 12px;
+    color: #777;
+}
+
+.hero-redesign-socials .socials-row .slash {
+    color: #444;
+    margin: 0 4px;
+}
+
+.hero-redesign-socials .socials-row .social-link {
+    color: #777;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.hero-redesign-socials .socials-row .social-link:hover {
+    color: #FF6B00;
+}
+
+/* Right Edge Scroll */
+.hero-redesign-scroll {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%) rotate(90deg);
+    font-family: "Geist", monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #333;
+    z-index: 3;
+    white-space: nowrap;
+}
+
+
+/* ─── Mobile (< 768px) ─────────────────────────────────────────────────────── */
+@media (max-width: 767px) {
+
+
+.hero-redesign-name {
+        font-size: clamp(46px, 15vw, 55px);
+        white-space: nowrap;
+        width: 100%;
+        left: 0;
+        top: 44%;
+        transform: translateY(-100%);
+        text-align: center;
+        line-height: 0.88;
+        z-index: 1;
+    }
+
+    /* Photo: shorter, still centered from bottom */
+    .hero-redesign-photo {
+        height: 62%;
+    }
+
+
+    .hero-redesign-left-mid {
+        left: 50%;
+        top: 155px;
+        transform: translateX(-50%);
+        width: 92%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 6px 18px;
+        z-index: 4;
+    }
+
+    .hero-redesign-left-mid .status-item {
+        width: 100%;
+        justify-content: center;
+        font-size: 9px;
+        margin-bottom: 0;
+    }
+
+    .hero-redesign-left-mid .stat-item {
+        text-align: center;
+        gap: 1px;
+    }
+
+    .hero-redesign-left-mid .stat-item .stat-number {
+        font-size: 20px;
+    }
+
+    .hero-redesign-left-mid .stat-item .stat-label {
+        font-size: 8px;
+    }
+
+    .hero-redesign-right-mid {
+        left: 50%;
+        transform: translateX(-50%);
+        right: auto;
+        top: auto;
+        bottom: 80px;
+        width: 92%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 6px 18px;
+        text-align: center;
+        z-index: 4;
+    }
+
+    .hero-redesign-right-mid .right-mid-item {
+        text-align: center;
+        flex: 0 0 auto;
+    }
+
+    .hero-redesign-right-mid .right-mid-item:first-child,
+    .hero-redesign-right-mid .right-mid-item:last-child {
+        text-align: center;
+    }
+
+    .hero-redesign-right-mid .right-mid-item .item-label {
+        font-size: 8px;
+    }
+
+    .hero-redesign-right-mid .right-mid-item .item-value {
+        font-size: 11px;
+    }
+
+    /*
+     * Contact (E / T) → bottom-left, same baseline as socials.
+     */
+    .hero-redesign-contact {
+        left: 20px;
+        bottom: 20px;
+        transform: none;
+        width: auto;
+        white-space: nowrap;
+    }
+
+    .hero-redesign-contact .contact-row {
+        font-size: 10px;
+    }
+
+    /*
+     * Socials → bottom-right, same baseline as contact.
+     * Description hidden to save space.
+     */
+    .hero-redesign-socials {
+        right: 20px;
+        bottom: 20px;
+        left: auto;
+        transform: none;
+        width: auto;
+        text-align: right;
+        max-width: 220px;
+        white-space: nowrap;
+    }
+
+    .hero-redesign-socials .description-text {
+        display: none;
+    }
+
+    .hero-redesign-socials .socials-row {
+        font-size: 10px;
+        white-space: nowrap;
+    }
+
+    .hero-redesign-socials .socials-row .social-link {
+        padding: 4px 2px;
+        display: inline-block;
+        color: #777;
+        text-decoration: none;
+        transition: color 0.2s ease;
+    }
+
+    /* Hide scroll hint */
+    .hero-redesign-scroll {
+        display: none;
+    }
+}
+
+/* ─── Load Animations ──────────────────────────────────────────────────────── */
+@keyframes fadeOnly {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes portraitRise {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+/* All content elements start hidden, fade only — no transform conflict */
+.hero-redesign-name,
+.hero-redesign-left-mid,
+.hero-redesign-right-mid,
+.hero-redesign-contact,
+.hero-redesign-socials,
+.hero-redesign-scroll,
+.hero-redesign-glow {
+    opacity: 0;
+    animation: fadeOnly 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero-redesign-glow      { animation-delay: 0.0s; }
+.hero-redesign-name      { animation-delay: 0.1s; }
+.hero-redesign-left-mid  { animation-delay: 0.2s; }
+.hero-redesign-right-mid { animation-delay: 0.3s; }
+.hero-redesign-contact   { animation-delay: 0.4s; }
+.hero-redesign-socials   { animation-delay: 0.45s; }
+.hero-redesign-scroll    { animation-delay: 0.5s; }
+
+/* Portrait rises from bottom last, after everything is visible */
+.hero-redesign-photo {
+    opacity: 0;
+    animation: portraitRise 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: 0.7s;
+}
